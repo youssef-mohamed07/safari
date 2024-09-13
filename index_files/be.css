@@ -15,7 +15,7 @@ body {
     --mfn-column-gap-bottom: 40px;
     --mfn-column-gap-left: 12px;
     --mfn-column-gap-right: 12px;
-    --mfn-article-box-decoration: #0089F7; /* podpiac pod themecolor */
+    --mfn-article-box-decoration: #CF9771; /* podpiac pod themecolor */
     --mfn-before-after-slider: #fff;
     --mfn-before-after-label: rgba(0,0,0,0.25);
     --mfn-before-after-label-color: #fff;
@@ -25,14 +25,14 @@ body {
     --mfn-infobox-line: rgba(255,255,255,.2);
     --mfn-faq-line: rgba(0,0,0,.1);
     --mfn-clients-tiles: rgba(0,0,0,.08);
-    --mfn-clients-tiles-hover: #0089F7;
-    --mfn-offer-thumbs-nav: #0089F7;
+    --mfn-clients-tiles-hover: #CF9771;
+    --mfn-offer-thumbs-nav: #CF9771;
     --mfn-timeline-date-bg: #f8f8f8;
-    --mfn-sliding-box-bg: #0089F7;
+    --mfn-sliding-box-bg: #CF9771;
     --mfn-tabs-border-width: 1px;
     --mfn-tabs-border-color: rgba(0,0,0,.08);
     --mfn-shape-divider: #000;
-    --mfn-icon-box-icon: #0089F7;
+    --mfn-icon-box-icon: #CF9771;
     --mfn-popup-tmpl-offset: 30px;
     --mfn-exitbutton-font-size: 16px;
     --mfn-exitbutton-size: 30px;
@@ -2921,7 +2921,7 @@ body.error404:not(.events-archive) #Content{padding:0!important}
   /* Highlight underline */
   .highlight.highlight-underline {position: relative; padding: 0; border-radius: unset; background-color: unset !important; background-image: unset; }
   .highlight.highlight-underline .highlight-word { position: relative; z-index: 1; }
-  .highlight.highlight-underline .highlight-word .highlight-border { content: ""; position: absolute; left: 0; bottom: 20%; width: calc(100% + 0.3em); height: 15%; margin-left: -0.15em; transform: skew(-12deg) translateX(0); background:#0089F7;  z-index: -1; }
+  .highlight.highlight-underline .highlight-word .highlight-border { content: ""; position: absolute; left: 0; bottom: 20%; width: calc(100% + 0.3em); height: 15%; margin-left: -0.15em; transform: skew(-12deg) translateX(0); background:#CF9771;  z-index: -1; }
 
 
 /* tooltip*/
@@ -6058,7 +6058,7 @@ a.icon_bar,.dark a.icon_bar{color:#444;}
 
     /* Icon box fix */
     .mfn-menu-item-megamenu .mfn-icon-box {
-        --mfn-header-icon-color: #0089F7;
+        --mfn-header-icon-color: #CF9771;
         --mfn-header-menu-icon-size: 7vh;
     }
     .mfn-menu-item-megamenu .mfn-icon-box .icon-wrapper img,

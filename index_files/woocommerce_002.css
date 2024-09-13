@@ -25,7 +25,7 @@ body {
     --mfn-woo-heading-color: #626262; /* Text color, previously H1 #161922 */
     --mfn-woo-themecolor: #17a4db; /* Theme color */
     --mfn-woo-bg-themecolor: #1d95b9; /* Theme color */
-    --mfn-woo-border-themecolor: #0089F7; /* Theme color */
+    --mfn-woo-border-themecolor: #CF9771; /* Theme color */
     /* constants */
     --mfn-woo-bg-box: rgba(0,0,0,.03);
     --mfn-woo-border: rgba(0,0,0,.08);
@@ -1075,10 +1075,10 @@ body.content-brightness-dark {
 
 .select2-dropdown { background-color: #fff; border-color: #d5e5ee; border-radius: 0; }
 .select2-container--default .select2-search--dropdown .select2-search__field { border-width: 1px; margin-bottom: 0; color: #626262; background-color: rgba(255,255,255,1); border-color: #EBEBEB; } /* Style inputa */
-.select2-container--default .select2-search--dropdown .select2-search__field:focus { color: #0089F7; background-color: rgba(233,245,252,1) !important; border-color: #d5e5ee; }  /* Style focus inputa */
+.select2-container--default .select2-search--dropdown .select2-search__field:focus { color: #CF9771; background-color: rgba(233,245,252,1) !important; border-color: #d5e5ee; }  /* Style focus inputa */
 
 .select2-container--default .select2-results__option--highlighted[aria-selected],
-.select2-container--default .select2-results__option--highlighted[data-selected] { background-color: #0089F7; color: #fff; } /* Theme color i tekst w zaleznoscu od koloru */
+.select2-container--default .select2-results__option--highlighted[data-selected] { background-color: #CF9771; color: #fff; } /* Theme color i tekst w zaleznoscu od koloru */
 
 
 /* Cart link */
