@@ -512,66 +512,57 @@ soon as possible.</p> </div>
 <div class="wpcf7 js" id="wpcf7-f9042-p9022-o1" lang="en-US" dir="ltr">
 <div class="screen-reader-response"><p role="status" aria-live="polite" aria-atomic="true"></p> <ul></ul></div>
 <form id="contact-form" class="wpcf7-form" novalidate="novalidate">
-  <p>
-    <label>Your name<br>
-      <input type="text" name="your-name" required minlength="2" maxlength="50" pattern="[A-Za-z\s]+" title="Name should only contain letters and spaces">
-    </label>
-    <span class="error" id="name-error"></span>
-  </p>
-  <p>
-    <label>Your email<br>
-      <input type="email" name="your-email" required>
-    </label>
-    <span class="error" id="email-error"></span>
-  </p>
-  <p>
-    <label>Your phone<br>
-      <input type="tel" name="your-phone" required pattern="[0-9]{11}" title="Phone number should be 10 digits">
-    </label>
-    <span class="error" id="phone-error"></span>
-  </p>
-  <p>
-    <label>How many people?<br>
-      <input type="number" name="your-peoples" required min="1" max="100">
-    </label>
-    <span class="error" id="people-error"></span>
-  </p>
-  <p>
-    <label>Date of Tour<br>
-      <input type="date" name="date-956" required min="">
-    </label>
-    <span class="error" id="date-error"></span>
-  </p>
-  <p>
-    <label>Subject<br>
-      <input type="text" name="your-subject" required minlength="2" maxlength="100">
-    </label>
-    <span class="error" id="subject-error"></span>
-  </p>
-  <p>
-    <label>Your message (optional)<br>
-      <textarea name="your-message" maxlength="500"></textarea>
-    </label>
-    <span class="error" id="message-error"></span>
-  </p>
-  <p><input type="submit" value="Submit"></p>
-</form>
+    <p>
+      <label>Your name<br>
+        <input type="text" name="your-name" required minlength="2" maxlength="50" pattern="[A-Za-z\s]+" title="Name should only contain letters and spaces">
+      </label>
+      <span class="error" id="name-error"></span>
+    </p>
+    <p>
+      <label>Your email<br>
+        <input type="email" name="your-email" required>
+      </label>
+      <span class="error" id="email-error"></span>
+    </p>
+    <p>
+      <label>Your phone<br>
+        <input type="tel" name="your-phone" required pattern="[0-9]{11}" title="Phone number should be 10 digits">
+      </label>
+      <span class="error" id="phone-error"></span>
+    </p>
+    <p>
+      <label>How many people?<br>
+        <input type="number" name="your-peoples" required min="1" max="100">
+      </label>
+      <span class="error" id="people-error"></span>
+    </p>
+    <p>
+      <label>Date of Tour<br>
+        <input type="date" name="date-956" required min="">
+      </label>
+      <span class="error" id="date-error"></span>
+    </p>
+    <p>
+      <label>Subject<br>
+        <input type="text" name="your-subject" required minlength="2" maxlength="100">
+      </label>
+      <span class="error" id="subject-error"></span>
+    </p>
+    <p>
+      <label>Your message (optional)<br>
+        <textarea name="your-message" maxlength="500"></textarea>
+      </label>
+      <span class="error" id="message-error"></span>
+    </p>
+    <p><input type="submit" value="Submit"></p>
+  </form>
   <style>
     .error {
       color: red;
       font-size: 0.8em;
     }
   </style>
-  <script>
-    document.getElementById('contact-form').addEventListener('submit', function(event) {
-      event.preventDefault(); // Prevents the form from submitting in the default way
-      
-      // Insert your form submission logic here, such as sending data to EmailJS or your backend.
   
-      // Clear the form after successful submission
-      this.reset();
-    });
-  </script>
 
 </div>
 	
