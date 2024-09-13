@@ -23,8 +23,8 @@ body {
     /* .php */
     --mfn-woo-body-color: #626262; /* Text color */
     --mfn-woo-heading-color: #626262; /* Text color, previously H1 #161922 */
-    --mfn-woo-themecolor: #0089F7; /* Theme color */
-    --mfn-woo-bg-themecolor: #0089F7; /* Theme color */
+    --mfn-woo-themecolor: #17a4db; /* Theme color */
+    --mfn-woo-bg-themecolor: #1d95b9; /* Theme color */
     --mfn-woo-border-themecolor: #0089F7; /* Theme color */
     /* constants */
     --mfn-woo-bg-box: rgba(0,0,0,.03);
