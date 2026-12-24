@@ -1,0 +1,24 @@
+/* Local fixes layered over the exported WordPress styles. */
+
+/* Hero text sits on a photo: darken the photo so the heading and tagline stay readable. */
+.elementor-section.elementor-top-section:first-child > .elementor-background-overlay { background-color: #000 !important; opacity: .5 !important; }
+
+/* List items already have a bullet: drop the second, empty one. */
+.elementor-tab-content li > .gdlr-core-icon-list-icon { display: none; }
+
+/* Gallery photos come in different shapes: show them all at one size. */
+.slider .slide img { aspect-ratio: 3 / 2; object-fit: cover; }
+
+/* Shop cart and account need a WordPress backend, which this static site does not have. */
+#header_cart, .myaccount_button, .header-cart, .header-cart-count, .mfn-header-login, .mfn-cart-holder, .mfn-cart-overlay { display: none !important; }
+
+/* The theme icon font was never exported: draw the few icons in use with Font Awesome. */
+.icon-heart-empty-fa, .icon-doc-text, .icon-menu-fine, .icon-cancel-fine, .icon_stop, .icon_star, .icon_heart, .icon_images { font-family: "Font Awesome 6 Free" !important; font-style: normal; font-weight: 900; }
+.icon-heart-empty-fa::before { content: "\f004" !important; font-weight: 400; }
+.icon-doc-text::before { content: "\f15c" !important; }
+.icon-menu-fine::before { content: "\f0c9" !important; }
+.icon-cancel-fine::before { content: "\f00d" !important; }
+.icon_stop::before { content: "\f0c8" !important; font-size: .5em; vertical-align: middle; }
+.icon_star::before { content: "\f005" !important; }
+.icon_heart::before { content: "\f004" !important; }
+.icon_images::before { content: "\f302" !important; }

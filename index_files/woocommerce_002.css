@@ -985,7 +985,7 @@ body.content-brightness-dark {
 .widget_price_filter .price_label{padding-top:10px}
 .widget_price_filter .price_slider{margin-bottom:20px!important}
 .widget_price_filter .price_slider_amount{line-height:inherit!important}
-.woocommerce .widget_price_filter .ui-slider .ui-slider-range{box-shadow:0 0 0;background-color:var(--mfn-woo-bg-themecolor);border-top:none;background-image:url(../images/stripes/stripes_3_b.png)}
+.woocommerce .widget_price_filter .ui-slider .ui-slider-range{box-shadow:0 0 0;background-color:var(--mfn-woo-bg-themecolor);border-top:none;background-image:none}
 .woocommerce .widget_price_filter .ui-slider .ui-slider-handle{background:#fff!important;border-width:4px;border-style:solid}
 
 /* Price filter (new) */
@@ -1000,7 +1000,7 @@ body.content-brightness-dark {
 
 
 /* Shopping cart */
-.woocommerce .widget_shopping_cart p.total{background-color:#fff;background-image:url(../images/stripes/stripes_3_b.png);overflow:hidden;padding:10px 12px!important}
+.woocommerce .widget_shopping_cart p.total{background-color:#fff;background-image:none;overflow:hidden;padding:10px 12px!important}
 .woocommerce .widget_shopping_cart p.total strong{float:left;margin-right:4px}
 .woocommerce .widget_shopping_cart p.total .amount{float:left}
 .woocommerce .widget_shopping_cart p.total .button_cart{float:right}
